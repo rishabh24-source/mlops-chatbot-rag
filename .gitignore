@@ -1,0 +1,21 @@
+# Virtual environments
+venv/
+.env/
+__pycache__/
+
+# Data & models
+data/
+datasets/
+models/
+*.csv
+*.pkl
+*.pt
+*.h5
+*.onnx
+
+# Python cache
+*.pyc
+
+# OS
+.DS_Store
+
