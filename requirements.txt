@@ -1,0 +1,14 @@
+audioop-lts==0.2.2
+cffi==2.0.0
+comtypes==1.4.14
+numpy==2.4.0
+pycparser==2.23
+pypiwin32==223
+pyttsx3==2.99
+pywin32==311
+scipy==1.16.3
+sounddevice==0.5.3
+SpeechRecognition==3.14.5
+standard-aifc==3.13.0
+standard-chunk==3.13.0
+typing_extensions==4.15.0
